@@ -1,4 +1,4 @@
-# 💫 Xin chào! Tớ là BTM-XD1412
+# 💫 Xin chào!
 
 <div align="center">
 
